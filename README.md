@@ -34,17 +34,7 @@ I have built lab-ready control/DSP pipelines on NI FlexRIO (Kintex-7): fixed-poi
 
 ---
 
-## Full-stack IoT Greenhouse (tiny demo system)
-- **Hardware:** Arduino Mega, SIM800L GSM, custom PCB (Altium), pump, fan, RGB lights, ultrasonic tank level  
-- **Backend:** Django + DRF, MySQL 8, Gunicorn/Uvicorn; endpoints for ingest, control, forecasts  
-- **Frontend:** Svelte SPA, Chart.js, **iro.js** color picker, Excel/PDF export; 5 s live refresh, dark mode  
-- **ML:** server-side GRU (seq2seq) predicts 24 h horizon from the last 7 days (1-min resampled)  
-
-- **Repos:** [Backend](https://github.com/ArashG3831/Greenhouse-Project) • [Frontend](https://github.com/ArashG3831/Greenhouse-Project-Frontend)
-
----
-
-## Other projects
+## Other pinned projects
 - **Cooperative mapping in Webots** (2× e-puck, LIDAR, occupancy grid, PID follower, A\*)  
 - **Bicopter attitude control** (Simulink; Lead vs PID; nonlinear + disturbance tests)  
 - **RV32I VHDL CPU** (single-cycle; testbench + waves; Vivado/XSim)
