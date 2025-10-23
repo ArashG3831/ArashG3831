@@ -1,16 +1,18 @@
-## Hi there 👋
+# Arash Ganjei — Control & Real-Time DSP on FPGAs
 
-<!--
-**ArashG3831/ArashG3831** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I have built **lab-ready control/DSP pipelines** on NI FlexRIO (Kintex-7): fixed-point design, DMA streaming, host parity vs MATLAB.
+Also: UAV control (Simulink), multi-robot mapping (Webots), and a VHDL RV32I core (RISC V).
 
-Here are some ideas to get you started:
+**For supervisors:**  
+-  **Start here (30-second overview)** — results, screenshots, and links to code & releases  
+-  **Look-Ahead IIR @125 MHz** — −81.8 dB NMSE vs MATLAB, pure +1-sample delay  
+-  **Mark-II Phase Estimator** — ~2.7e-3 rad RMS, BRAM-loaded weights, dual DMA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Highlights
+- FlexRIO (PXIe-7972R + NI-5782R), Q2.13/Q4.14 fixed-point, SCTL at 125 MHz  
+- Full host↔FPGA DMA pipelines; MATLAB parity scripts; releases with .lvbitx + small datasets  
+- Control: bicopter lead/PID, disturbance tests; multi-robot mapping & A* in Webots; RV32I in VHDL
+
+> Contact: arash.ganjei92@gmail.com • github.com/ArashG3831
