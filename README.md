@@ -10,16 +10,12 @@ I have built lab-ready control/DSP pipelines on NI FlexRIO (Kintex-7): fixed-poi
 ---
 
 ## Start here
-- **Look-Ahead IIR @125 MHz** → README + Release bitfile; host VI + MATLAB parity  
-- **Mark-II Phase Estimator** → precomputed weights, dual Host→Target DMAs, BRAM loader  
-- **Full-stack IoT Greenhouse** → [Backend (Django)](https://github.com/ArashG3831/Greenhouse-Project) • [Frontend (Svelte)](https://github.com/ArashG3831/Greenhouse-Project-Frontend)
-  - Sensors (temp, RH, soil moisture, CO₂ proxy, light, leaf color, water level), PID loops for moisture/light/humidity  
-  - GSM (SIM800L) uplink → Django REST + MySQL → Svelte dashboard (Chart.js, iro.js)  
-  - Controls: Auto/On/Off for pump/fan/light, intensity slider, RGB picker, one-tap 10 mL dose  
-  - Forecasts: 24 h GRU job (server-side), exports (Excel/PDF), Docker Compose  
-- **Webots: 2× e-puck cooperative mapping + A\*** → one-command demo world + GIF  
-- **Bicopter (Simulink)** → nonlinear→linear→Lead vs PID→disturbance tests  
-- **RV32I VHDL CPU** → single-cycle core with test programs & waveforms in XSim
+- **Look-Ahead IIR @125 MHz:** README + Release bitfile; host VI + MATLAB parity  
+- **Mark-II Phase Estimator:** → precomputed weights, dual Host→Target DMAs, BRAM loader  
+- **Full-stack IoT Greenhouse:** [Backend (Django)](https://github.com/ArashG3831/Greenhouse-Project) • [Frontend (Svelte)](https://github.com/ArashG3831/Greenhouse-Project-Frontend) 
+- **Webots: 2× e-puck cooperative mapping + A\*:** one-command demo world + GIF  
+- **Bicopter (Simulink):** nonlinear→linear→Lead vs PID→disturbance tests  
+- **RV32I VHDL CPU:** single-cycle core with test programs & waveforms in XSim
 
 ---
 
